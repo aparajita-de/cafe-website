@@ -1,0 +1,65 @@
+.home {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(62, 39, 35, 0.7) 0%, rgba(139, 94, 60, 0.4) 100%);
+}
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #fdfaf6;
+}
+
+.home-text {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.home-title {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.home-title span {
+  color: #d4a574;
+  display: block;
+}
+
+.home-tagline {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  .home {
+    background-attachment: scroll;
+    min-height: 500px;
+  }
+
+  .home-title {
+    font-size: 2.5rem;
+  }
+
+  .home-tagline {
+    font-size: 1.1rem;
+  }
+}
